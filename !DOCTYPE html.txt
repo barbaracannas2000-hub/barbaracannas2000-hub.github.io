@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbara Cannas</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Barbara Cannas</h1>
+    <p>Graphic Designer</p>
+
+    <div class="links">
+
+      <a href="#">Portfolio →</a>
+
+      <a href="#">Instagram →</a>
+
+      <a href="#">Behance →</a>
+
+      <a href="#">LinkedIn →</a>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
